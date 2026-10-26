@@ -1,0 +1,29 @@
+# Glass TV - app disattivate sullo Xiaomi TV Box S 2nd Gen (pm disable-user, reversibile)
+# (c) 2026 Alen Henjas
+# statistiche e telemetria
+com.miui.tv.analytics
+com.xiaomi.statistic
+# sezioni della home xiaomi / google tv non piu' usate
+com.mitv.tvhome.oemtab
+com.mitv.tvhome.atv
+com.mitv.tvhome.mitvplus
+com.mitv.tvhome.michannel
+# app preinstallate inutili
+com.xiaomi.mimusic2
+com.mitv.gallery
+com.xiaomi.mitv.smartshare
+com.xiaomo.tv.milegal
+com.xm.webcontent
+com.google.android.videos
+com.google.android.play.games
+com.google.android.marvin.talkback
+com.android.printspooler
+com.google.android.feedback
+# sfondo animato di google (sostituito dal salvaschermo leggero)
+com.google.android.apps.tv.dreamx
+# home di google tv sostituita da glass (riattivate da 99_ripristino.bat)
+com.google.android.apps.tv.launcherx
+com.google.android.tungsten.setupwraith
+# NON TOCCARE: com.google.android.gms, com.android.vending, com.google.android.katniss (voce),
+# com.google.android.apps.mediashell (chromecast), com.google.android.webview, com.droidlogic.*,
+# com.xiaomi.mitv.updateservice (aggiornamenti), xiaomi.tvservice
