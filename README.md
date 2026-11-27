@@ -101,7 +101,7 @@ Prima di scrivere una riga di codice ho analizzato il box via ADB (proprietà, d
 | Uscita video | 4K **30 Hz** (interfaccia a 30 fps) | 1080p 60 Hz / 4K 30 Hz a scelta | fluidità doppia; 4K in un clic per film e serie |
 | Animazioni finestre / transizioni / app | 1.0 / 1.0 / 1.0 | 0.35 / 0.35 / 0.5 | sistema più reattivo |
 | Scansioni Wi-Fi e Bluetooth in background | attive | spente | meno carico e meno interferenze |
-| DNS | automatico (provider) | **Cloudflare DNS-over-TLS** | risoluzione più rapida e cifrata |
+| DNS | automatico (provider) | automatico (provider) | provato Cloudflare DNS-over-TLS in modalità rigida e poi rimosso nella 5.7: ~300–450 ms per risoluzione e rischio di blocchi nelle dirette |
 | Salvaschermo | sfondo animato Google (~270 MB di RAM) | salvaschermo leggero | RAM per le app |
 | HDMI-CEC | attivo | attivo, cambio lingua dalla TV disattivato | spegnimento TV con Glass, lingua stabile |
 | App di sistema inutili | attive | **19 disattivate** (reversibile) | meno processi, meno telemetria |

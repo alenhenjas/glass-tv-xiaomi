@@ -14,9 +14,9 @@ echo [2/5] niente scansioni wi-fi e bluetooth in background
 %S% settings put global wifi_scan_always_enabled 0
 %S% settings put global ble_scan_always_enabled 0
 %S% settings put global wifi_networks_available_notification_on 0
-echo [3/5] dns privato cloudflare (dns-over-tls)
-%S% settings put global private_dns_mode hostname
-%S% settings put global private_dns_specifier 1dot1dot1dot1.cloudflare-dns.com
+echo [3/5] dns automatico del router (la modalita' privata rigida puo' bloccare lo streaming)
+%S% settings put global private_dns_mode opportunistic
+%S% settings delete global private_dns_specifier
 echo [4/5] salvaschermo leggero al posto dello sfondo animato di google (~270 MB di ram)
 %S% settings put secure screensaver_components com.android.dreams.basic/com.android.dreams.basic.Colors
 %S% settings put secure screensaver_default_component com.android.dreams.basic/com.android.dreams.basic.Colors
